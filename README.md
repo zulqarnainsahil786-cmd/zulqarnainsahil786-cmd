@@ -1,4 +1,21 @@
+# Hi, I'm Zulqarnain Sahil 👋
 
+### 📊 Data Science Learner
+
+- 🌱 I'm currently learning **Python, Pandas and Data Science**
+- 📚 I'm learning **Data Cleaning, Data Analysis and Machine Learning**
+- 💻 Skills: Python | Pandas | NumPy
+- 🎯 Goal: To become a Data Scientist
+- 📍 From Pakistan
+
+### 🛠️ Tools I Use
+- Python
+- Pandas
+- VS Code
+- Jupyter Notebook
+- GitHub
+
+⚡ Fun fact: I love working with data and finding answers from it.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Zulqarnain Sahil) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Zulqarnain Sahil) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Zulqarnain Sahil) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zulqarnainsahil786@gmail.com) 
 
