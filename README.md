@@ -1,4 +1,21 @@
-## Hi there 👋
+# Hi, I'm Zulqarnain Sahil 👋
+
+### 📊 Data Science Learner
+
+- 🌱 I'm currently learning **Python, Pandas and Data Science**
+- 📚 I'm learning **Data Cleaning, Data Analysis and Machine Learning**
+- 💻 Skills: Python | Pandas | NumPy
+- 🎯 Goal: To become a Data Scientist
+- 📍 From Pakistan
+
+### 🛠️ Tools I Use
+- Python
+- Pandas
+- VS Code
+- Jupyter Notebook
+- GitHub
+
+⚡ Fun fact: I love working with data and finding answers from it.
 
 <!--
 **zulqarnainsahil786-cmd/zulqarnainsahil786-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
